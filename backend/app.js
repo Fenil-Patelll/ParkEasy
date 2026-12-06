@@ -15,7 +15,7 @@ dotenv.config();
 // Connect to MongoDB
 mongoose
   .connect(
-    "mongodb+srv://***REMOVED***:***REMOVED***@userparkeasy.olqblp4.mongodb.net/",
+    process.env.MONGODB_URI,
     {
       useNewUrlParser: true,
       useUnifiedTopology: true,

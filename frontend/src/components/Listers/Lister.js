@@ -60,7 +60,7 @@ const Lister = () => {
     }
   }
   const { isLoaded, loadError } = useLoadScript({
-    googleMapsApiKey: "***REMOVED***",
+    googleMapsApiKey: process.env.REACT_APP_API_KEY,
     libraries,
   });
 

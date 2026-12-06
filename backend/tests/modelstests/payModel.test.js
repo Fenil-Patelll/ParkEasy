@@ -1,9 +1,10 @@
+require('dotenv').config();
 const mongoose = require('mongoose');
 const Payment = require('../../models/payModel');
 
 describe('Payment Model', () => {
   beforeAll(async () => {
-    await mongoose.connect('mongodb+srv://***REMOVED***:***REMOVED***@userparkeasy.olqblp4.mongodb.net/', { useNewUrlParser: true, useUnifiedTopology: true });
+    await mongoose.connect(process.env.MONGODB_URI, { useNewUrlParser: true, useUnifiedTopology: true });
   });
 
   afterAll(async () => {
