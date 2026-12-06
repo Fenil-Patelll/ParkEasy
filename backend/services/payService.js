@@ -1,6 +1,4 @@
-const stripe = require("stripe")(
-  "***REMOVED***"
-);
+const stripe = require("stripe")(process.env.STRIPE_SECRET_KEY);
 const Payment = require("../models/payModel");
 
 async function createPayment(price, address, userName, to, host) {

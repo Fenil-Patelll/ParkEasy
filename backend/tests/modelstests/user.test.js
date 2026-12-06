@@ -1,10 +1,11 @@
+require('dotenv').config();
 // tests/modelsTests/userModel.test.js
 const mongoose = require('mongoose');
 const User = require('../../models/User');
 
 describe('User Model', () => {
   beforeAll(async () => {
-    await mongoose.connect('mongodb+srv://***REMOVED***:***REMOVED***@userparkeasy.olqblp4.mongodb.net/', {
+    await mongoose.connect(process.env.MONGODB_URI, {
       useNewUrlParser: true,
       useUnifiedTopology: true,
     });
