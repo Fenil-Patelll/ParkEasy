@@ -60,7 +60,7 @@ const Lister = () => {
     }
   }
   const { isLoaded, loadError } = useLoadScript({
-    googleMapsApiKey: "AIzaSyCCW8GIa8MXFBzdmKFWJs5PL77pHIOtJaU",
+    googleMapsApiKey: process.env.REACT_APP_API_KEY,
     libraries,
   });
 

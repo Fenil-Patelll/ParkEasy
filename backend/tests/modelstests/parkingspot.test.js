@@ -1,10 +1,11 @@
+require('dotenv').config();
 // tests/modelsTests/parkingSpotModel.test.js
 const mongoose = require('mongoose');
 const ParkingSpot = require('../../models/ParkingSpot');
 
 describe('ParkingSpot Model', () => {
   beforeAll(async () => {
-    await mongoose.connect('mongodb+srv://parkeasy123:parkeasy123@userparkeasy.olqblp4.mongodb.net/', {
+    await mongoose.connect(process.env.MONGODB_URI, {
       useNewUrlParser: true,
       useUnifiedTopology: true,
     });
